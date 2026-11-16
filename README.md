@@ -65,7 +65,7 @@ Modular Python platform comparing cloud service pricing across AWS, Azure, GCP, 
 
 <table align="center">
 <tr>
-<td align="center" width="100"><img src="https://techstack-generator.vercel.app/python-icon.svg" width="40" height="40" alt="Python"/><br>Python</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python"/><br>Python</td>
 <td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/><br>JavaScript</td>
 <td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQL / SQLite"/><br>SQL</td>
 <td align="center" width="100"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40" height="40" alt="TensorFlow"/><br>TensorFlow</td>
@@ -74,27 +74,27 @@ Modular Python platform comparing cloud service pricing across AWS, Azure, GCP, 
 <tr>
 <td align="center" width="100"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40" alt="Scikit-Learn"/><br>Scikit-Learn</td>
 <td align="center" width="100"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="40" height="40" alt="OpenCV"/><br>OpenCV</td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/yolo" width="40" height="40" alt="YOLO"/><br>YOLO</td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/ultralytics" width="40" height="40" alt="Ultralytics"/><br>Ultralytics</td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/yolo/111F68/white" width="40" height="40" alt="YOLO"/><br>YOLO</td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/ultralytics/111F68/white" width="40" height="40" alt="Ultralytics"/><br>Ultralytics</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/huggingface" width="40" height="40" alt="Hugging Face"/><br>Hugging Face</td>
 </tr>
 <tr>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/huggingface" width="40" height="40" alt="Transformers"/><br>Transformers</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/langchain" width="40" height="40" alt="LangChain"/><br>LangChain</td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/ollama" width="40" height="40" alt="Ollama"/><br>Ollama</td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/ollama/black/white" width="40" height="40" alt="Ollama"/><br>Ollama</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/flask" width="40" height="40" alt="Flask"/><br>Flask</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/fastapi" width="40" height="40" alt="FastAPI"/><br>FastAPI</td>
 </tr>
 <tr>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/streamlit" width="40" height="40" alt="Streamlit"/><br>Streamlit</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/openapiinitiative" width="40" height="40" alt="REST APIs"/><br>REST APIs</td>
-<td align="center" width="100"><img src="https://techstack-generator.vercel.app/aws-icon.svg" width="40" height="40" alt="AWS"/><br>AWS</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="AWS"/><br>AWS</td>
 <td align="center" width="100"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" width="40" height="40" alt="GCP"/><br>GCP</td>
-<td align="center" width="100"><img src="https://techstack-generator.vercel.app/docker-icon.svg" width="40" height="40" alt="Docker"/><br>Docker</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker"/><br>Docker</td>
 </tr>
 <tr>
 <td align="center" width="100"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40" alt="Git"/><br>Git</td>
-<td align="center" width="100"><img src="https://techstack-generator.vercel.app/github-icon.svg" width="40" height="40" alt="GitHub"/><br>GitHub</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub"/><br>GitHub</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/zapier" width="40" height="40" alt="Zapier"/><br>Zapier</td>
 <td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/><br>Linux</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/ffmpeg" width="40" height="40" alt="FFmpeg"/><br>FFmpeg</td>
