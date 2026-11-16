@@ -28,15 +28,17 @@ Graduate in Information Science and Engineering from MVJ College of Engineering,
 <tr>
 <td width="50%" valign="top">
 
-**RAG HR Chatbot**
+**RAG HR Chatbot**<br>
 Streamlit-based HR assistant using a Retrieval-Augmented Generation pipeline — FAISS vector search, BM25 re-ranking, and a Groq LLM for grounded, policy-accurate answers. PDF ingestion, chunking, and embedding generation for context-aware retrieval. Containerized with Docker.
-`Python` `LangChain` `FAISS` `Streamlit` `Docker`
+
+`Python` `LangChain` `FAISS` `Groq` `Streamlit` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-**Lead Management Automation System**
+**Lead Management Automation System**<br>
 End-to-end automated lead pipeline (Google Forms → Sheets → Gmail → Calendar) built on Zapier, with a custom lead-scoring model, conditional email logic, timezone-aware follow-ups, and automatic sales-rep assignment.
+
 `Zapier` `Automation` `Lead Scoring`
 
 </td>
@@ -44,15 +46,17 @@ End-to-end automated lead pipeline (Google Forms → Sheets → Gmail → Calend
 <tr>
 <td width="50%" valign="top">
 
-**AI-Based Assistive Technology for the Visually Impaired**
+**AI-Based Assistive Technology for the Visually Impaired**<br>
 Streamlit app combining Tesseract OCR + Google TTS for text recognition and speech output, with real-time YOLO/OpenCV object detection for environmental awareness and navigation assistance.
+
 `Python` `OpenCV` `YOLO` `Tesseract OCR` `Google TTS`
 
 </td>
 <td width="50%" valign="top">
 
-**Cloud Pricing Aggregator Platform**
+**Cloud Pricing Aggregator Platform**<br>
 Modular Python platform comparing cloud service pricing across AWS, Azure, GCP, and Oracle, combining local datasets with live API-driven updates and interactive Streamlit dashboards.
+
 `Python` `REST APIs` `Streamlit`
 
 </td>
@@ -110,7 +114,7 @@ Modular Python platform comparing cloud service pricing across AWS, Azure, GCP, 
 <td width="180" valign="top"><strong>Dec 2025 — Present</strong></td>
 <td valign="top">
 
-**Software Engineer – Machine Learning** · EmageSoft Private Limited
+**Software Engineer – Machine Learning** · EmageSoft Private Limited<br>
 Full-time · On-site, Bengaluru
 
 </td>
@@ -119,7 +123,7 @@ Full-time · On-site, Bengaluru
 <td width="180" valign="top">Sep 2025 — Nov 2025</td>
 <td valign="top">
 
-**Software Engineer Intern** · Codes Minds Software Consultancy
+**Software Engineer Intern** · Codes Minds Software Consultancy<br>
 Hybrid, Bengaluru
 
 </td>
@@ -128,7 +132,7 @@ Hybrid, Bengaluru
 <td width="180" valign="top">Apr 2025 — Aug 2025</td>
 <td valign="top">
 
-**Research Intern** · Connectivity IT Solutions
+**Research Intern** · Connectivity IT Solutions<br>
 Hybrid, Bengaluru
 
 </td>
@@ -137,26 +141,29 @@ Hybrid, Bengaluru
 <td width="180" valign="top">Sep 2024 — Apr 2025</td>
 <td valign="top">
 
-**AI & Machine Learning Intern** · Rooman Technologies Pvt Ltd
+**AI & Machine Learning Intern** · Rooman Technologies Pvt Ltd<br>
 Remote, Bengaluru
 
 </td>
 </tr>
 </table>
 
-- **Education**
-Bachelor of Engineering, Information Science and Engineering — MVJ College of Engineering, Bangalore (2021–2025)
+<br/>
+
+## Education
+
+**Bachelor of Engineering**, Information Science and Engineering — MVJ College of Engineering, Bangalore (2021–2025)
 
 <br/>
 
 ## Contact
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/likithgs" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/likithgs"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   &nbsp;&nbsp;
   <a href="mailto:likithmanju11@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/LikithGS11" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/LikithGS11"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
 
