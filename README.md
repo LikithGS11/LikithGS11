@@ -30,7 +30,7 @@ I care about the whole path from model to product: training, evaluation, fast AP
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="justify">
 
 **RAG HR Chatbot**<br>
 HR policy assistant with hybrid retrieval — FAISS dense search unioned with BM25, score-fused and re-ranked by a cross-encoder — answered by a Groq-hosted LLM with streaming responses and inline page-level citations. Includes follow-up question rewriting, an evaluation harness on a golden question set, and a Next.js + Tailwind chat UI. Dockerized backend + frontend.
@@ -38,7 +38,7 @@ HR policy assistant with hybrid retrieval — FAISS dense search unioned with BM
 `Python` `FastAPI` `FAISS` `BM25` `Sentence-Transformers` `Groq` `Next.js` `Docker`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="justify">
 
 **Lead Management Automation System**<br>
 End-to-end automated lead pipeline (Google Forms → Sheets → Gmail → Calendar) built on Zapier, with a custom lead-scoring model, conditional email logic, timezone-aware follow-ups, and automatic sales-rep assignment.
@@ -48,7 +48,7 @@ End-to-end automated lead pipeline (Google Forms → Sheets → Gmail → Calend
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="justify">
 
 **AI-Based Assistive Technology for the Visually Impaired**<br>
 Streamlit app combining Tesseract OCR + Google TTS for text recognition and speech output, with real-time YOLO/OpenCV object detection for environmental awareness and navigation assistance.
@@ -56,7 +56,7 @@ Streamlit app combining Tesseract OCR + Google TTS for text recognition and spee
 `Python` `OpenCV` `YOLO` `Tesseract OCR` `Google TTS`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="justify">
 
 **Cloud Pricing Aggregator Platform**<br>
 Modular Python platform comparing cloud service pricing across AWS, Azure, GCP, and Oracle, combining local datasets with live API-driven updates and interactive Streamlit dashboards.
