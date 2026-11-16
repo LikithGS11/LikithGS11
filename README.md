@@ -1,5 +1,5 @@
 <h1 align="center">Likith G S</h1>
-<p align="center"><strong>AI Engineer — LLMs, RAG pipelines & automation systems</strong></p>
+<p align="center"><strong>AI/ML Engineer — Computer Vision, LLMs & RAG Systems</strong></p>
 
 <p align="center">Bengaluru, Karnataka, India</p>
 
@@ -7,17 +7,21 @@
 
 ## About
 
-I build scalable, intelligent systems across machine learning, NLP, and automation — from RAG pipelines and LLM-driven chatbots to workflow automation and cloud-integrated applications. Currently a Software Engineer – Machine Learning at **EmageSoft**, with prior experience across LLM automation, cloud infrastructure research, and applied ML.
+I'm an AI/ML engineer who builds AI that works outside the notebook.
 
-Graduate in Information Science and Engineering from MVJ College of Engineering, Bangalore.
+My work spans **computer vision** and **LLMs**. On the vision side: real-time object detection, segmentation and tracking, plus video anomaly detection that catches what doesn't belong. On the language side: RAG assistants that answer from your documents, cite their sources, and are tested against a fixed set of real questions.
+
+I care about the whole path from model to product: training, evaluation, fast APIs, clean interfaces, and containerized deployment.
 
 <br/>
 
 ## What I Build
 
-- **RAG & LLM systems** — retrieval-augmented chatbots with vector search and re-ranking for accurate, grounded responses.
+- **RAG & LLM systems** — retrieval-augmented chatbots with hybrid search (FAISS + BM25), cross-encoder re-ranking, and streaming, cited answers; self-hosted LLM serving with vLLM and Ollama.
 - **Automation pipelines** — multi-step workflows connecting forms, sheets, email, and calendars, with conditional logic and lead scoring.
-- **Applied ML & CV** — classification, clustering, object detection, and anomaly detection (spatial + temporal), using occlusion-aware tracking, Kalman filtering, and optical flow for motion/state analysis.
+- **Computer vision & video analytics** — object detection and segmentation (YOLO, RF-DETR, SAM), multi-object tracking with occlusion handling, Kalman filtering, optical flow, and keypoint detection.
+- **Video anomaly detection** — spatial and temporal anomaly models for industrial video, from training through to real-time inference pipelines.
+- **Full-stack AI apps** — FastAPI backends with Next.js/React frontends, PostgreSQL, Redis job queues, and Docker Compose deployment.
 - **Cloud-integrated tooling** — pricing/data aggregation across AWS, Azure, GCP, and Oracle.
 
 <br/>
@@ -29,9 +33,9 @@ Graduate in Information Science and Engineering from MVJ College of Engineering,
 <td width="50%" valign="top">
 
 **RAG HR Chatbot**<br>
-Streamlit-based HR assistant using a Retrieval-Augmented Generation pipeline — FAISS vector search, BM25 re-ranking, and a Groq LLM for grounded, policy-accurate answers. PDF ingestion, chunking, and embedding generation for context-aware retrieval. Containerized with Docker.
+HR policy assistant with hybrid retrieval — FAISS dense search unioned with BM25, score-fused and re-ranked by a cross-encoder — answered by a Groq-hosted LLM with streaming responses and inline page-level citations. Includes follow-up question rewriting, an evaluation harness on a golden question set, and a Next.js + Tailwind chat UI. Dockerized backend + frontend.
 
-`Python` `LangChain` `FAISS` `Groq` `Streamlit` `Docker`
+`Python` `FastAPI` `FAISS` `BM25` `Sentence-Transformers` `Groq` `Next.js` `Docker`
 
 </td>
 <td width="50%" valign="top">
@@ -70,37 +74,44 @@ Modular Python platform comparing cloud service pricing across AWS, Azure, GCP, 
 <table align="center">
 <tr>
 <td align="center" width="100"><img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python"/><br>Python</td>
+<td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/><br>TypeScript</td>
 <td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/><br>JavaScript</td>
-<td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQL / SQLite"/><br>SQL</td>
-<td align="center" width="100"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40" height="40" alt="TensorFlow"/><br>TensorFlow</td>
-<td align="center" width="100"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="40" height="40" alt="PyTorch"/><br>PyTorch</td>
+<td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL"/><br>PostgreSQL</td>
+<td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="40" height="40" alt="Redis"/><br>Redis</td>
 </tr>
 <tr>
+<td align="center" width="100"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="40" height="40" alt="PyTorch"/><br>PyTorch</td>
+<td align="center" width="100"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40" height="40" alt="TensorFlow"/><br>TensorFlow</td>
 <td align="center" width="100"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40" alt="Scikit-Learn"/><br>Scikit-Learn</td>
+<td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/><br>NumPy</td>
+<td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/><br>Pandas</td>
+</tr>
+<tr>
 <td align="center" width="100"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="40" height="40" alt="OpenCV"/><br>OpenCV</td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/yolo/111F68/white" width="40" height="40" alt="YOLO"/><br>YOLO</td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/ultralytics/111F68/white" width="40" height="40" alt="Ultralytics"/><br>Ultralytics</td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/ultralytics/111F68/white" width="40" height="40" alt="Ultralytics YOLO"/><br>Ultralytics YOLO</td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/meta" width="40" height="40" alt="SAM"/><br>SAM</td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/mediapipe" width="40" height="40" alt="MediaPipe"/><br>MediaPipe</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/huggingface" width="40" height="40" alt="Hugging Face"/><br>Hugging Face</td>
 </tr>
 <tr>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/huggingface" width="40" height="40" alt="Transformers"/><br>Transformers</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/langchain" width="40" height="40" alt="LangChain"/><br>LangChain</td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/vllm" width="40" height="40" alt="vLLM"/><br>vLLM</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/ollama/black/white" width="40" height="40" alt="Ollama"/><br>Ollama</td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/flask" width="40" height="40" alt="Flask"/><br>Flask</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/fastapi" width="40" height="40" alt="FastAPI"/><br>FastAPI</td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/flask" width="40" height="40" alt="Flask"/><br>Flask</td>
 </tr>
 <tr>
+<td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" alt="React"/><br>React</td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/nextdotjs/black/white" width="40" height="40" alt="Next.js"/><br>Next.js</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/streamlit" width="40" height="40" alt="Streamlit"/><br>Streamlit</td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/openapiinitiative" width="40" height="40" alt="REST APIs"/><br>REST APIs</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker"/><br>Docker</td>
+<td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/><br>Linux</td>
+</tr>
+<tr>
 <td align="center" width="100"><img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="AWS"/><br>AWS</td>
 <td align="center" width="100"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" width="40" height="40" alt="GCP"/><br>GCP</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker"/><br>Docker</td>
-</tr>
-<tr>
 <td align="center" width="100"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40" alt="Git"/><br>Git</td>
-<td align="center" width="100"><img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub"/><br>GitHub</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/zapier" width="40" height="40" alt="Zapier"/><br>Zapier</td>
-<td align="center" width="100"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/><br>Linux</td>
 <td align="center" width="100"><img src="https://cdn.simpleicons.org/ffmpeg" width="40" height="40" alt="FFmpeg"/><br>FFmpeg</td>
 </tr>
 </table>
