@@ -170,11 +170,11 @@ Remote, Bengaluru
 ## Contact
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/likithgs"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  &nbsp;&nbsp;
-  <a href="mailto:likithmanju11@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/LikithGS11"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/likithgs"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn"/></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:likithmanju11@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Email"/></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/LikithGS11"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub"/></a>
 </p>
 
 
