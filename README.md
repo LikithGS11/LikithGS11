@@ -122,7 +122,7 @@ Modular Python platform comparing cloud service pricing across AWS, Azure, GCP, 
 
 <table>
 <tr>
-<td width="180" valign="top"><strong>Dec 2025 — Present</strong></td>
+<td width="180" valign="top"><strong>Dec 2025 — Nov 2026</strong></td>
 <td valign="top">
 
 **Software Engineer – Machine Learning** · EmageSoft Private Limited<br>
@@ -162,6 +162,8 @@ Remote, Bengaluru
 <br/>
 
 ## Education
+
+**Master of Technology (M.Tech)** — New Horizon College of Engineering (NHCE), Bengaluru, Karnataka, India (2026–Present)
 
 **Bachelor of Engineering**, Information Science and Engineering — MVJ College of Engineering, Bangalore (2021–2025)
 
