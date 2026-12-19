@@ -122,8 +122,8 @@ Modular Python platform comparing cloud service pricing across AWS, Azure, GCP, 
 
 <table width="100%">
 <tr>
-<td width="180" valign="top">Dec 2025 — Nov 2026</td>
-<td width="80%" valign="top">
+<td width="220" valign="top">Dec 2025 — Nov 2026</td>
+<td width="680" valign="top">
 
 **Software Engineer – Machine Learning** · EmageSoft Private Limited<br>
 Full-time · On-site, Bengaluru
@@ -131,8 +131,8 @@ Full-time · On-site, Bengaluru
 </td>
 </tr>
 <tr>
-<td width="180" valign="top">Sep 2025 — Nov 2025</td>
-<td width="80%" valign="top">
+<td width="220" valign="top">Sep 2025 — Nov 2025</td>
+<td width="680" valign="top">
 
 **Software Engineer Intern** · Codes Minds Software Consultancy<br>
 Hybrid, Bengaluru
@@ -140,8 +140,8 @@ Hybrid, Bengaluru
 </td>
 </tr>
 <tr>
-<td width="180" valign="top">Apr 2025 — Aug 2025</td>
-<td width="80%" valign="top">
+<td width="220" valign="top">Apr 2025 — Aug 2025</td>
+<td width="680" valign="top">
 
 **Research Intern** · Connectivity IT Solutions<br>
 Hybrid, Bengaluru
@@ -149,8 +149,8 @@ Hybrid, Bengaluru
 </td>
 </tr>
 <tr>
-<td width="180" valign="top">Sep 2024 — Apr 2025</td>
-<td width="80%" valign="top">
+<td width="220" valign="top">Sep 2024 — Apr 2025</td>
+<td width="680" valign="top">
 
 **AI & Machine Learning Intern** · Rooman Technologies Pvt Ltd<br>
 Remote, Bengaluru
