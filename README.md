@@ -128,14 +128,6 @@ End-to-end automated lead pipeline (Google Forms → Sheets → Gmail → Calend
 **Software Engineer – Machine Learning** · EmageSoft Private Limited<br>
 Full-time · On-site, Bengaluru
 
-<div align="left">
-
-- Developed unsupervised video anomaly detection, trained only on normal production footage, to catch product defects and missing components.
-- Built real-time tube tracking and placement verification with YOLO segmentation and ByteTrack, reaching **95.8% mAP@50 at about 20 FPS** on Full HD video.
-- Built an LLM chatbot with vLLM and guardrails for controlling platform workflows in natural language.
-
-</div>
-
 </td>
 </tr>
 <tr>
@@ -144,12 +136,6 @@ Full-time · On-site, Bengaluru
 
 **Software Engineer Intern** · Codes Minds Software Consultancy<br>
 Hybrid, Bengaluru
-
-<div align="left">
-
-- Built internal and client-facing chatbots, plus an end-to-end lead management pipeline with Zapier.
-
-</div>
 
 </td>
 </tr>
@@ -160,12 +146,6 @@ Hybrid, Bengaluru
 **Research Intern** · Connectivity IT Solutions<br>
 Hybrid, Bengaluru
 
-<div align="left">
-
-- Developed a cloud pricing comparison platform in Python covering AWS, Azure, GCP, and Oracle.
-
-</div>
-
 </td>
 </tr>
 <tr>
@@ -174,12 +154,6 @@ Hybrid, Bengaluru
 
 **AI & Machine Learning Intern** · Rooman Technologies Pvt Ltd<br>
 Remote, Bengaluru
-
-<div align="left">
-
-- Developed CNN-based image classification models with TensorFlow and Keras.
-
-</div>
 
 </td>
 </tr>
