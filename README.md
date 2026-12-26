@@ -32,18 +32,18 @@ I care about the whole path from model to product: training, evaluation, fast AP
 <tr>
 <td width="50%" valign="top" align="justify">
 
-**RAG HR Chatbot**<br>
-HR policy assistant with hybrid retrieval — FAISS dense search unioned with BM25, score-fused and re-ranked by a cross-encoder — answered by a Groq-hosted LLM with streaming responses and inline page-level citations. Includes follow-up question rewriting, an evaluation harness on a golden question set, and a Next.js + Tailwind chat UI. Dockerized backend + frontend.
+**[Citely](https://github.com/LikithGS11/citely-local)**<br>
+Private document assistant that runs locally and answers questions with citations to the exact document and page. Combines pgvector semantic search with BM25 keyword search and a local LLM through Ollama. Includes OCR, document versioning, background processing with Celery, and search analytics.
 
-`Python` `FastAPI` `FAISS` `BM25` `Sentence-Transformers` `Groq` `Next.js` `Docker`
+`Python` `FastAPI` `Next.js` `PostgreSQL` `pgvector` `BM25` `Celery` `Redis` `Ollama`
 
 </td>
 <td width="50%" valign="top" align="justify">
 
-**Lead Management Automation System**<br>
-End-to-end automated lead pipeline (Google Forms → Sheets → Gmail → Calendar) built on Zapier, with a custom lead-scoring model, conditional email logic, timezone-aware follow-ups, and automatic sales-rep assignment.
+**Cloud Pricing Aggregator Platform**<br>
+Modular Python platform comparing cloud service pricing across AWS, Azure, GCP, and Oracle, combining local datasets with live API-driven updates and interactive Streamlit dashboards.
 
-`Zapier` `Automation` `Lead Scoring`
+`Python` `REST APIs` `Streamlit`
 
 </td>
 </tr>
@@ -58,10 +58,10 @@ Streamlit app combining Tesseract OCR + Google TTS for text recognition and spee
 </td>
 <td width="50%" valign="top" align="justify">
 
-**Cloud Pricing Aggregator Platform**<br>
-Modular Python platform comparing cloud service pricing across AWS, Azure, GCP, and Oracle, combining local datasets with live API-driven updates and interactive Streamlit dashboards.
+**Lead Management Automation System**<br>
+End-to-end automated lead pipeline (Google Forms → Sheets → Gmail → Calendar) built on Zapier, with a custom lead-scoring model, conditional email logic, timezone-aware follow-ups, and automatic sales-rep assignment.
 
-`Python` `REST APIs` `Streamlit`
+`Zapier` `Automation` `Lead Scoring`
 
 </td>
 </tr>
