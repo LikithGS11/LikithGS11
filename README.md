@@ -130,8 +130,8 @@ Full-time · On-site, Bengaluru
 
 <div align="left">
 
-- Built real-time tube tracking and placement verification with YOLO segmentation and ByteTrack, reaching **95.8% mAP@50 at about 20 FPS** on Full HD video.
 - Developed unsupervised video anomaly detection, trained only on normal production footage, to catch product defects and missing components.
+- Built real-time tube tracking and placement verification with YOLO segmentation and ByteTrack, reaching **95.8% mAP@50 at about 20 FPS** on Full HD video.
 - Built an LLM chatbot with vLLM and guardrails for controlling platform workflows in natural language.
 
 </div>
