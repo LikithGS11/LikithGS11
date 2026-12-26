@@ -163,9 +163,9 @@ Remote, Bengaluru
 
 ## Education
 
-**Master of Technology (M.Tech)** — New Horizon College of Engineering (NHCE), Bengaluru, Karnataka, India (2026–Present)
+**Master of Technology (M.Tech), Computer Science and Engineering** — New Horizon College of Engineering, Bengaluru (2026–Present)
 
-**Bachelor of Engineering**, Information Science and Engineering — MVJ College of Engineering, Bangalore (2021–2025)
+**Bachelor of Engineering (B.E.), Information Science and Engineering** — MVJ College of Engineering, Bengaluru (2021–2025)
 
 <br/>
 
