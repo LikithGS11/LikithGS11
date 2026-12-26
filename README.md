@@ -1,7 +1,7 @@
 <h1 align="center">Likith G S</h1>
 <p align="center"><strong>AI/ML Engineer — Computer Vision, LLMs & RAG Systems</strong></p>
 
-<p align="center">Bengaluru, Karnataka, India</p>
+<p align="center">Bengaluru, Karnataka, India · <a href="https://likithgs11.github.io/">Portfolio</a></p>
 
 <br/>
 
@@ -32,7 +32,7 @@ I care about the whole path from model to product: training, evaluation, fast AP
 <tr>
 <td width="50%" valign="top" align="justify">
 
-**Citely — Local RAG Document Assistant**<br>
+**[Citely — Local RAG Document Assistant](https://github.com/LikithGS11/citely-local)**<br>
 Private document assistant that runs locally and answers questions with citations to the exact document and page. Combines pgvector semantic search with BM25 keyword search and a local LLM through Ollama. Includes OCR, document versioning, background processing with Celery, and search analytics.
 
 `Python` `FastAPI` `Next.js` `PostgreSQL` `pgvector` `BM25` `Celery` `Redis` `Ollama`
@@ -50,10 +50,10 @@ Modular Python platform comparing cloud service pricing across AWS, Azure, GCP, 
 <tr>
 <td width="50%" valign="top" align="justify">
 
-**AI-Based Assistive Technology for the Visually Impaired**<br>
-Streamlit app combining Tesseract OCR + Google TTS for text recognition and speech output, with real-time YOLO/OpenCV object detection for environmental awareness and navigation assistance.
+**[VisionAI — Assistive Vision App](https://github.com/LikithGS11/VISIONAI)** · Team project<br>
+AI assistant for blind and low-vision people. Describes scenes, reads and translates text, recognises Indian currency, and gives spoken obstacle warnings from a live camera. Speaks 8 languages and can run fully offline with a local vision model.
 
-`Python` `OpenCV` `YOLO` `Tesseract OCR` `Google TTS`
+`Python` `FastAPI` `React` `YOLO` `OpenCV` `Tesseract OCR` `Ollama`
 
 </td>
 <td width="50%" valign="top" align="justify">
@@ -128,6 +128,14 @@ End-to-end automated lead pipeline (Google Forms → Sheets → Gmail → Calend
 **Software Engineer – Machine Learning** · EmageSoft Private Limited<br>
 Full-time · On-site, Bengaluru
 
+<div align="left">
+
+- Built real-time tube tracking and placement verification with YOLO segmentation and ByteTrack, reaching **95.8% mAP@50 at about 20 FPS** on Full HD video.
+- Developed unsupervised video anomaly detection, trained only on normal production footage, to catch product defects and missing components.
+- Built an LLM chatbot with vLLM and guardrails for controlling platform workflows in natural language.
+
+</div>
+
 </td>
 </tr>
 <tr>
@@ -136,6 +144,12 @@ Full-time · On-site, Bengaluru
 
 **Software Engineer Intern** · Codes Minds Software Consultancy<br>
 Hybrid, Bengaluru
+
+<div align="left">
+
+- Built internal and client-facing chatbots, plus an end-to-end lead management pipeline with Zapier.
+
+</div>
 
 </td>
 </tr>
@@ -146,6 +160,12 @@ Hybrid, Bengaluru
 **Research Intern** · Connectivity IT Solutions<br>
 Hybrid, Bengaluru
 
+<div align="left">
+
+- Developed a cloud pricing comparison platform in Python covering AWS, Azure, GCP, and Oracle.
+
+</div>
+
 </td>
 </tr>
 <tr>
@@ -154,6 +174,12 @@ Hybrid, Bengaluru
 
 **AI & Machine Learning Intern** · Rooman Technologies Pvt Ltd<br>
 Remote, Bengaluru
+
+<div align="left">
+
+- Developed CNN-based image classification models with TensorFlow and Keras.
+
+</div>
 
 </td>
 </tr>
