@@ -32,7 +32,7 @@ I care about the whole path from model to product: training, evaluation, fast AP
 <tr>
 <td width="50%" valign="top" align="justify">
 
-**Citely**<br>
+**Citely — Local RAG Document Assistant**<br>
 Private document assistant that runs locally and answers questions with citations to the exact document and page. Combines pgvector semantic search with BM25 keyword search and a local LLM through Ollama. Includes OCR, document versioning, background processing with Celery, and search analytics.
 
 `Python` `FastAPI` `Next.js` `PostgreSQL` `pgvector` `BM25` `Celery` `Redis` `Ollama`
