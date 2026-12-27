@@ -7,9 +7,9 @@
 
 ## About
 
-I'm an AI/ML engineer who builds AI that works outside the notebook.
+I'm an AI/ML engineer specialising in computer vision for industrial inspection. I've built systems for video anomaly detection, object tracking and machine monitoring, and I also develop RAG apps and LLM chatbots.
 
-My work spans **computer vision** and **LLMs**. On the vision side: real-time object detection, segmentation and tracking, plus video anomaly detection that catches what doesn't belong. On the language side: RAG assistants that answer from your documents, cite their sources, and are tested against a fixed set of real questions.
+My work spans **computer vision** and **LLMs**. On the vision side: real-time object detection, segmentation and tracking, plus video anomaly detection that learns from normal footage and flags what doesn't belong. On the language side: RAG assistants that answer from your documents, cite their sources, and are tested against a fixed set of real questions.
 
 I care about the whole path from model to product: training, evaluation, fast APIs, clean interfaces, and containerized deployment.
 
@@ -20,7 +20,7 @@ I care about the whole path from model to product: training, evaluation, fast AP
 - **RAG & LLM systems** — retrieval-augmented chatbots with hybrid search (FAISS + BM25), cross-encoder re-ranking, and streaming, cited answers; self-hosted LLM serving with vLLM and Ollama.
 - **Automation pipelines** — multi-step workflows connecting forms, sheets, email, and calendars, with conditional logic and lead scoring.
 - **Computer vision & video analytics** — object detection and segmentation (YOLO, RF-DETR, SAM), multi-object tracking with occlusion handling, Kalman filtering, optical flow, and keypoint detection.
-- **Video anomaly detection** — spatial and temporal anomaly models for industrial video, from training through to real-time inference pipelines.
+- **Video anomaly detection** — PatchCore-based and temporal (3D CNN) anomaly models for industrial video, from training through to inference.
 - **Full-stack AI apps** — FastAPI backends with Next.js/React frontends, PostgreSQL, Redis job queues, and Docker Compose deployment.
 - **Cloud-integrated tooling** — pricing/data aggregation across AWS, Azure, GCP, and Oracle.
 
@@ -122,7 +122,7 @@ End-to-end automated lead pipeline (Google Forms → Sheets → Gmail → Calend
 
 <table width="100%">
 <tr>
-<td width="220" align="center" valign="middle">Dec 2025 — Nov 2026</td>
+<td width="220" align="center" valign="middle">Jan 2026 — Nov 2026</td>
 <td width="680" align="center" valign="middle">
 
 **Software Engineer – Machine Learning** · EmageSoft Private Limited<br>
